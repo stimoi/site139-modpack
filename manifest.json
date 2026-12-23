@@ -894,20 +894,6 @@
       ]
     },
     {
-      "id": "camera",
-      "name": "Caméra libre",
-      "text": "En vue extérieure, la caméra tourne sans faire tourner le personnage.",
-      "files": [
-        {
-          "path": "mods/BetterThirdPerson-Forge-1.20-1.9.0.jar",
-          "url": "https://cdn.modrinth.com/data/G1s2WpNo/versions/XkYduFuv/BetterThirdPerson-Forge-1.20-1.9.0.jar",
-          "sha256": "e8b575996cc5ff40e010161cca8923b8367ce210999da7f00487d4ce0de63755",
-          "size": 61525,
-          "once": false
-        }
-      ]
-    },
-    {
       "id": "fluidite",
       "name": "Fluidité",
       "text": "Affichage plus rapide, et jeu au repos quand la fenêtre est en arrière-plan.",
