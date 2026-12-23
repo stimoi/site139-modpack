@@ -717,6 +717,13 @@
       "once": false
     },
     {
+      "path": "mods/site139_textures-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139_textures-1.1.0.jar",
+      "sha256": "ec70fcc9a74435bded94dc65a4044dee1e6ffc1ec35e51328bdd972789fad84e",
+      "size": 1559674,
+      "once": false
+    },
+    {
       "path": "mods/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
       "url": "https://edge.forgecdn.net/files/6044/481/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
       "sha256": "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4",
