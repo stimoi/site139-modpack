@@ -717,10 +717,17 @@
       "once": false
     },
     {
-      "path": "mods/site139_textures-1.1.0.jar",
-      "url": "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139_textures-1.1.0.jar",
-      "sha256": "ec70fcc9a74435bded94dc65a4044dee1e6ffc1ec35e51328bdd972789fad84e",
-      "size": 1559674,
+      "path": "mods/site139_objets-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139_objets-1.0.0.jar",
+      "sha256": "d1575c4f2d8c259ce2e3ae979483fbd06ed8ba148654682156fcb50649a0a839",
+      "size": 65647,
+      "once": false
+    },
+    {
+      "path": "mods/site139_textures-1.2.0.jar",
+      "url": "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139_textures-1.2.0.jar",
+      "sha256": "a47659684ea154744a07ed585b0d82d56046970ffd958167546dce839af7e7dd",
+      "size": 1549349,
       "once": false
     },
     {
@@ -806,6 +813,134 @@
       "sha256": "4fdba55afc3b06eb7f646527437d1233a8f556ce3ad5712d8781f37525c7189b",
       "size": 169451,
       "once": false
+    }
+  ],
+  "options": [
+    {
+      "id": "shaders",
+      "name": "Shaders",
+      "text": "Lumières, ombres et eau réalistes. Demande une bonne carte graphique ; en jeu : Options, Options graphiques, Shader Packs.",
+      "files": [
+        {
+          "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+          "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+          "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+          "size": 2851119,
+          "once": false
+        },
+        {
+          "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+          "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+          "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
+          "size": 567666,
+          "once": false
+        },
+        {
+          "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+          "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+          "sha256": "c5c864c7865e5161e6dcd806f18b430fe94be5c9611a3f96644eb475f1454206",
+          "size": 406863,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "text": "Zoom fluide, touche réglable dans les commandes du jeu.",
+      "files": [
+        {
+          "path": "mods/zume-1.2.2.jar",
+          "url": "https://cdn.modrinth.com/data/o6qsdrrQ/versions/Rh2ImJ86/zume-1.2.2.jar",
+          "sha256": "c33b99e8976dfeb0aeb1afcc2ad8e65c7310532ae5ccc38c75317d672dc95e6f",
+          "size": 99445,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "meteo",
+      "name": "Météo et bulles",
+      "text": "Pluie, neige et bulles plus détaillées.",
+      "files": [
+        {
+          "path": "mods/particlerain-4.0.5+1.20.1-forge.jar",
+          "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/uYcm7WIM/particlerain-4.0.5%2B1.20.1-forge.jar",
+          "sha256": "d58b7a73e1fa764fec7aa900c9e6f0373ba505ad1867488dddfe4392e00b781c",
+          "size": 1261620,
+          "once": false
+        },
+        {
+          "path": "mods/make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar",
+          "url": "https://cdn.modrinth.com/data/gPCdW0Wr/versions/B7ndPMxE/make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar",
+          "sha256": "a702dc463ddf4d0a8b7d1fb90e9f718c66f131b9f038687f8df2e063b94d329e",
+          "size": 29475,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "animations",
+      "name": "Animations des joueurs",
+      "text": "Gestes visibles pour manger, grimper, ramer ou tenir une carte.",
+      "files": [
+        {
+          "path": "mods/notenoughanimations-forge-1.12.8-mc1.20.1.jar",
+          "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/ZexkJKYT/notenoughanimations-forge-1.12.8-mc1.20.1.jar",
+          "sha256": "3e0f1c56608dee1743a6bcf13c4a1f17a86e236d7b125e3e84fd271da4581faf",
+          "size": 1877968,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "name": "Caméra libre",
+      "text": "En vue extérieure, la caméra tourne sans faire tourner le personnage.",
+      "files": [
+        {
+          "path": "mods/BetterThirdPerson-Forge-1.20-1.9.0.jar",
+          "url": "https://cdn.modrinth.com/data/G1s2WpNo/versions/XkYduFuv/BetterThirdPerson-Forge-1.20-1.9.0.jar",
+          "sha256": "e8b575996cc5ff40e010161cca8923b8367ce210999da7f00487d4ce0de63755",
+          "size": 61525,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "fluidite",
+      "name": "Fluidité",
+      "text": "Affichage plus rapide, et jeu au repos quand la fenêtre est en arrière-plan.",
+      "files": [
+        {
+          "path": "mods/ImmediatelyFast-Forge-1.5.6+1.20.4.jar",
+          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/6XSg01MA/ImmediatelyFast-Forge-1.5.6%2B1.20.4.jar",
+          "sha256": "fdf5728ac785c12e4dd7bf1c7b5be133ff6228674fe9ca56f5b445b775f75cc1",
+          "size": 532088,
+          "once": false
+        },
+        {
+          "path": "mods/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+          "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/EjdIWWqG/dynamic-fps-3.11.4%2Bminecraft-1.20.0-forge.jar",
+          "sha256": "b0ecdf3a0619208441062ceeebce79256223ac4e341844a09a6859170d671920",
+          "size": 402345,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "nourriture",
+      "name": "Infos nourriture",
+      "text": "Montre ce que chaque aliment rapporte.",
+      "files": [
+        {
+          "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+          "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar",
+          "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+          "size": 47428,
+          "once": false
+        }
+      ]
     }
   ]
 }
