@@ -1,0 +1,811 @@
+{
+    "minecraft":  "1.20.1",
+    "forge":  "47.4.10",
+    "files":  [
+                  {
+                      "path":  "mods/abandonedworld-0.0.3-forge-1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/6496/314/abandonedworld-0.0.3-forge-1.20.1.jar",
+                      "sha256":  "fffd2d30d6570630d4f6da91fc8c1bca18b11437fbf2e1729b4df4c00fc4bf25",
+                      "size":  28279250,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/amendments-1.20-2.2.5.jar",
+                      "url":  "https://edge.forgecdn.net/files/7470/401/amendments-1.20-2.2.5.jar",
+                      "sha256":  "2ecb189991320d789cd2c539d770b5b52ad71eff93d186297d10853bcb6ee00a",
+                      "size":  1301022,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/architectury-9.2.14-forge.jar",
+                      "url":  "https://edge.forgecdn.net/files/5137/938/architectury-9.2.14-forge.jar",
+                      "sha256":  "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+                      "size":  580602,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/athena-forge-1.20.1-3.1.2.jar",
+                      "url":  "https://edge.forgecdn.net/files/5176/879/athena-forge-1.20.1-3.1.2.jar",
+                      "sha256":  "64eec9cffb8847a459536096ac396b135ffb07c7d9d13c6a47d9cd7b251276ab",
+                      "size":  91808,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/binocularsmod-1.02.jar",
+                      "url":  "https://edge.forgecdn.net/files/6334/718/binocularsmod-1.02.jar",
+                      "sha256":  "d4d5bf00000fc464d5d2d1ee500cf33943e3b284e078c2f01886a2c635fbfaff",
+                      "size":  412934,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/blockui-1.20.1-1.0.193.jar",
+                      "url":  "https://edge.forgecdn.net/files/7541/343/blockui-1.20.1-1.0.193.jar",
+                      "sha256":  "0658aea747cfaea37171ea0794e420c4ac40e638b1d7dec50d196086b80a4cb7",
+                      "size":  391010,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/cfm-forge-1.20.1-7.0.0-pre36.jar",
+                      "url":  "https://edge.forgecdn.net/files/4602/980/cfm-forge-1.20.1-7.0.0-pre36.jar",
+                      "sha256":  "5fdbc245003d2cb46b92eb9120d7bca7f03422628daed24c818baa195efe8663",
+                      "size":  2613393,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/chipped-forge-1.20.1-3.0.7.jar",
+                      "url":  "https://edge.forgecdn.net/files/5813/138/chipped-forge-1.20.1-3.0.7.jar",
+                      "sha256":  "300e02535342b710fb34409821de9d097b0d8b17f56a57a17d75d05c4c1c5b63",
+                      "size":  15060263,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/corpse-forge-1.20.1-1.0.23.jar",
+                      "url":  "https://edge.forgecdn.net/files/7018/272/corpse-forge-1.20.1-1.0.23.jar",
+                      "sha256":  "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c",
+                      "size":  245644,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/create-1.20.1-6.0.8.jar",
+                      "url":  "https://edge.forgecdn.net/files/7178/761/create-1.20.1-6.0.8.jar",
+                      "sha256":  "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+                      "size":  19170905,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/createdieselgenerators-1.20.1-1.3.12.jar",
+                      "url":  "https://edge.forgecdn.net/files/7932/785/createdieselgenerators-1.20.1-1.3.12.jar",
+                      "sha256":  "808e87b98ea9d42a43096a113a7fa1a89c65bee95608855c6cfe2914d6f1f642",
+                      "size":  3128610,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/create_ultimate_factory-2.2.4-forge-1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/8038/952/create_ultimate_factory-2.2.4-forge-1.20.1.jar",
+                      "sha256":  "11ba77c4739666c0f3d71ad0bdd5e77f7d460abf1c93de300fb6d8de35478a89",
+                      "size":  234456,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/Cuffed-1.20.1-1.3.14.jar",
+                      "url":  "https://edge.forgecdn.net/files/8094/298/Cuffed-1.20.1-1.3.14.jar",
+                      "sha256":  "1a0201de1ef8cc1ead35b19bdea7d656e6aa3c0139d8996d531d1f03f5f3d550",
+                      "size":  874533,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/curios-forge-5.14.1+1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/6418/456/curios-forge-5.14.1%2B1.20.1.jar",
+                      "sha256":  "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+                      "size":  398066,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/deltaboxlib-forge-2.2.0+1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/6680/592/deltaboxlib-forge-2.2.0%2B1.20.1.jar",
+                      "sha256":  "610ea0d84d7f97c1c9a2ca7b2090214198f099e64e70006e2afc0ddf1f709cc0",
+                      "size":  804529,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/dummmmmmy-1.20-2.0.12-forge.jar",
+                      "url":  "https://edge.forgecdn.net/files/7963/208/dummmmmmy-1.20-2.0.12-forge.jar",
+                      "sha256":  "bd7f168ec56f14a25d36d9d0dc4d281e88f77b1ba678907b5c570e5c051a5ca4",
+                      "size":  839685,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/Egorich SCP Labels 3.0.0.jar",
+                      "url":  "https://edge.forgecdn.net/files/6859/236/Egorich%20SCP%20Labels%203.0.0.jar",
+                      "sha256":  "9b38403d3899a8ef71284326a657b9beff1402c6445c149a33eef9aec8e2c211",
+                      "size":  13587947,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/embeddium-0.3.31+mc1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/5681/725/embeddium-0.3.31%2Bmc1.20.1.jar",
+                      "sha256":  "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+                      "size":  1320675,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/entityculling-forge-1.10.5-mc1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/8287/86/entityculling-forge-1.10.5-mc1.20.1.jar",
+                      "sha256":  "db0ee6aaf7e78d758885969e1d237e6efef07109195d4bb81fa06b304ddc12aa",
+                      "size":  1590221,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/FarmersDelight-1.20.1-1.3.2.jar",
+                      "url":  "https://edge.forgecdn.net/files/8083/474/FarmersDelight-1.20.1-1.3.2.jar",
+                      "sha256":  "47aed94bb9192c4978fe199f9d3ca5895aeccfbe5b5a0869fdf3aa011c2641f7",
+                      "size":  3313327,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/ferritecore-6.0.1-forge.jar",
+                      "url":  "https://edge.forgecdn.net/files/4810/975/ferritecore-6.0.1-forge.jar",
+                      "sha256":  "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+                      "size":  123034,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/flashlight-5.1-forge-1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/7540/975/flashlight-5.1-forge-1.20.1.jar",
+                      "sha256":  "57c68ce015ce9a5c73e161ae43e495c4f288f92b167f6bc6ad752a46fe7e34ef",
+                      "size":  4292916,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/FramedBlocks-9.4.3.jar",
+                      "url":  "https://edge.forgecdn.net/files/7386/520/FramedBlocks-9.4.3.jar",
+                      "sha256":  "58f4a8d8fb759a9db8754d83461df1b7b2e94426888259286d3acc316e6c6589",
+                      "size":  4251314,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/framework-forge-1.20.1-0.8.0.jar",
+                      "url":  "https://edge.forgecdn.net/files/7573/740/framework-forge-1.20.1-0.8.0.jar",
+                      "sha256":  "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0",
+                      "size":  383868,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/geckolib-forge-1.20.1-4.8.4.jar",
+                      "url":  "https://edge.forgecdn.net/files/8285/794/geckolib-forge-1.20.1-4.8.4.jar",
+                      "sha256":  "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747",
+                      "size":  1038209,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/jei-1.20.1-forge-15.20.0.112.jar",
+                      "url":  "https://edge.forgecdn.net/files/6600/311/jei-1.20.1-forge-15.20.0.112.jar",
+                      "sha256":  "2d3a86f503dbde51afa5142951525c37e227016ce8d9e7dfd10bbdd9233f0204",
+                      "size":  1385600,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/kotlinforforge-4.12.0-all.jar",
+                      "url":  "https://edge.forgecdn.net/files/7291/67/kotlinforforge-4.12.0-all.jar",
+                      "sha256":  "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+                      "size":  7442998,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/Lazr\u0027s Lib-1.20-1.1.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/5654/672/Lazr\u0027s%20Lib-1.20-1.1.1.jar",
+                      "sha256":  "0935a08ae878f498f5423daa3f4c2facd78f1056b770fe1411bd16e2cf57ab3a",
+                      "size":  120029,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/marbledsarsenal-1.20.1forge-2.4.0.0.jar",
+                      "url":  "https://edge.forgecdn.net/files/7760/146/marbledsarsenal-1.20.1forge-2.4.0.0.jar",
+                      "sha256":  "e399a59a30d40651d1cab943c5f80dd79fb58d7d1ff7268ae1e314cae8a3b63b",
+                      "size":  389987,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/mcore-1.20.1-1.0.3.0.jar",
+                      "url":  "https://edge.forgecdn.net/files/6058/648/mcore-1.20.1-1.0.3.0.jar",
+                      "sha256":  "b9a5e6fa48b9d02806f6ee34899d84d27e09c7cded035f2834de2bed83fc4267",
+                      "size":  121205,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/mcw-furniture-3.4.1-mc1.20.1forge.jar",
+                      "url":  "https://edge.forgecdn.net/files/7255/630/mcw-furniture-3.4.1-mc1.20.1forge.jar",
+                      "sha256":  "9f068315ac5ae7c4b76a6ac0679cde9be59d5cbf37488a477f13b95fe1cbc37d",
+                      "size":  2174615,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/modernfix-forge-5.27.66+mc1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/8459/635/modernfix-forge-5.27.66%2Bmc1.20.1.jar",
+                      "sha256":  "7db0c735b9037937757dcc9d40e0b6e2dee5f01336096e1a3a2a371ed0cfda4d",
+                      "size":  1002234,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/moonlight-1.20-2.16.34-forge.jar",
+                      "url":  "https://edge.forgecdn.net/files/8261/419/moonlight-1.20-2.16.34-forge.jar",
+                      "sha256":  "007c05ae799417ca7aa26669c5d97be9dface5b6fc27aca4ca8031cafe4ddd6e",
+                      "size":  1419416,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/musicbox-forge-2.0.2+1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/6680/610/musicbox-forge-2.0.2%2B1.20.1.jar",
+                      "sha256":  "f45110c820aeb56a7e0542c5f14979bae4985d08413cb70a5762fe722e7c35b6",
+                      "size":  170771,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/nfm-2026.01.30-1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/7553/148/nfm-2026.01.30-1.20.1.jar",
+                      "sha256":  "3422c2b7aafa436127e605fc00e450fbbe36836c5b8c6b03eb43d23270318111",
+                      "size":  2347618,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/pizzacraft-1.20.1-7.0.8.jar",
+                      "url":  "https://edge.forgecdn.net/files/5278/11/pizzacraft-1.20.1-7.0.8.jar",
+                      "sha256":  "e2f2265dcee5a91960e97e2651c65a376e8e6905c8250d9f744901a50b20f533",
+                      "size":  539247,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+                      "url":  "https://edge.forgecdn.net/files/4587/214/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar",
+                      "sha256":  "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+                      "size":  181437,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/pointblank-forge-1.20.1-2.2.0.jar",
+                      "url":  "https://edge.forgecdn.net/files/8855/556/pointblank-forge-1.20.1-2.2.0.jar",
+                      "sha256":  "1ccb60a61e904ac9dd4ea35b0fed087aa6b9d915dc7722b1acc3a48cba48639f",
+                      "size":  21427894,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+                      "url":  "https://edge.forgecdn.net/files/6231/176/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+                      "sha256":  "c404b9e5cf8595427a72d4ca6ee5730289168762b463f169be3ae5dfe3727ded",
+                      "size":  136923,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+                      "url":  "https://edge.forgecdn.net/files/5659/871/resourcefullib-forge-1.20.1-2.1.29.jar",
+                      "sha256":  "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+                      "size":  432753,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/SCP Foundation Requisites 3.2.jar",
+                      "url":  "https://edge.forgecdn.net/files/8776/960/SCP%20Foundation%20Requisites%203.2.jar",
+                      "sha256":  "6072fa64c55265ee5b5c47182ffcf7ee130909cee97d4082917fd7374d1603e6",
+                      "size":  80281116,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/site139-0.9.2.jar",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139-0.9.2.jar",
+                      "sha256":  "8192e1e2df10e455b8c37a33cbbe1620c0eae94643d97286f467fcd0b0c4e35d",
+                      "size":  5552535,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/site139_cafe-2.0.3.jar",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139_cafe-2.0.3.jar",
+                      "sha256":  "4c7c3847b0007fba0345c9c6958c6fe761159f2a5dabf8ccf897c26e176d028c",
+                      "size":  421042,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/6044/481/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+                      "sha256":  "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4",
+                      "size":  511601,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/sodiumextras-forge-1.0.7-1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/6041/697/sodiumextras-forge-1.0.7-1.20.1.jar",
+                      "sha256":  "ce9a13c5f07e350f9c0b86af9e096aedb91cbc72996e59646da61ec724f1e4df",
+                      "size":  438540,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/6100/812/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+                      "sha256":  "37ec0b6248f04e856e6e5ba2066c4ded9981ce128282a9b45cdb10b67b9c8415",
+                      "size":  443978,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/some-assembly-required-1.20.1-4.2.3.jar",
+                      "url":  "https://edge.forgecdn.net/files/7658/719/some-assembly-required-1.20.1-4.2.3.jar",
+                      "sha256":  "a088a094500bd6efed8a05a168debc8903322686df97297af9dc8fe5cab3d03d",
+                      "size":  421627,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/spark-1.10.53-forge.jar",
+                      "url":  "https://edge.forgecdn.net/files/4738/952/spark-1.10.53-forge.jar",
+                      "sha256":  "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed",
+                      "size":  3114590,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/supplementaries-1.20-3.1.43-forge.jar",
+                      "url":  "https://edge.forgecdn.net/files/7884/611/supplementaries-1.20-3.1.43-forge.jar",
+                      "sha256":  "6132fc23a2fe1da0ca57439b35526ee9a1a8d898397ff8e61b2d08fb951cdf6a",
+                      "size":  13667742,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/survivorsarsenal-1.1.7_test_version.jar",
+                      "url":  "https://edge.forgecdn.net/files/10324/774/survivorsarsenal-1.1.7_test_version.jar",
+                      "sha256":  "d73fdfbfaa8d02b8f3e1b2ae908db75edb5d5badff52137b3f67fb5f1739e005",
+                      "size":  5554366,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/table_top_craft-1.20.1-6.1.2.jar",
+                      "url":  "https://edge.forgecdn.net/files/5318/681/table_top_craft-1.20.1-6.1.2.jar",
+                      "sha256":  "f27c7028ba08932986b170c06abcf991c98af14746ac045e237781b58ac5d82c",
+                      "size":  1466790,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/TCTcore-1.20.1.jar",
+                      "url":  "https://edge.forgecdn.net/files/7377/769/TCTcore-1.20.1.jar",
+                      "sha256":  "03d0b937f1615a9b9b333e7d889ffd16da587e720e6dba930c855bc0a99c413e",
+                      "size":  822737,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/tempad-forge-1.20.1-2.3.4.jar",
+                      "url":  "https://edge.forgecdn.net/files/5515/64/tempad-forge-1.20.1-2.3.4.jar",
+                      "sha256":  "927f6d6eb3bb5648320b57f5b0316cf54163d88f820d97ee75321335e6445a1b",
+                      "size":  194421,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/tfmg-1.0.2f.jar",
+                      "url":  "https://edge.forgecdn.net/files/7344/584/tfmg-1.0.2f.jar",
+                      "sha256":  "a789d1519fd4033334d0e217b252c557095b8007922247bfe53ee9db4f76a63d",
+                      "size":  5343749,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/voicechat-forge-1.20.1-2.6.21.jar",
+                      "url":  "https://edge.forgecdn.net/files/8464/69/voicechat-forge-1.20.1-2.6.21.jar",
+                      "sha256":  "26bb5a271fbff83c39c9f956d108157db46acb868a67175176d1233693771434",
+                      "size":  4918879,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/walkietalkie-forge-1.20.1-1.3.0.jar",
+                      "url":  "https://edge.forgecdn.net/files/5133/440/walkietalkie-forge-1.20.1-1.3.0.jar",
+                      "sha256":  "4fdba55afc3b06eb7f646527437d1233a8f556ce3ad5712d8781f37525c7189b",
+                      "size":  169451,
+                      "once":  false
+                  },
+                  {
+                      "path":  "mods/worldedit-mod-7.2.15.jar",
+                      "url":  "https://edge.forgecdn.net/files/4586/218/worldedit-mod-7.2.15.jar",
+                      "sha256":  "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c",
+                      "size":  5825402,
+                      "once":  false
+                  },
+                  {
+                      "path":  "config/amendments-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/amendments-client.toml",
+                      "sha256":  "8eab3ba39b22456ffd9d28281d4cff6a56bd8732d354190d8445c99ad2c02851",
+                      "size":  4363,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/amendments-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/amendments-common.toml",
+                      "sha256":  "7c0d6e5285fa81d9967a2562e03bc3e4aaf202b696defb3ad29973d38599c154",
+                      "size":  5008,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/binocularsmod-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/binocularsmod-client.toml",
+                      "sha256":  "ae7817114dc0cc2a02957c90d9e3d586b3289283cb2c402336b37a49ba4bd067",
+                      "size":  306,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/cfm-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/cfm-client.toml",
+                      "sha256":  "68883ba076ad71004509e33c8578fc3f6be093a5c66d7523928977162219cf20",
+                      "size":  190,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/cfm-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/cfm-common.toml",
+                      "sha256":  "27aa738212d7314f08bed2fcfb782a146cf5889a3f0891a74dfb1c22e94d2b2e",
+                      "size":  259,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/create-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/create-client.toml",
+                      "sha256":  "7c40bc004ba478b13d0c99c2b644e50cf3a1d2d60d9b40df15822da8d8ad710c",
+                      "size":  4397,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/create-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/create-common.toml",
+                      "sha256":  "36a4d9f5da68f6801b83ce0c4a1a8805fbeffb0dd997f2d405465d7774522296",
+                      "size":  157,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/createdieselgenerators-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/createdieselgenerators-client.toml",
+                      "sha256":  "517f456eab2ca28cfcd471b2fefb23641301a3bbf49fc5c4a9111914166aea93",
+                      "size":  247,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/createdieselgenerators-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/createdieselgenerators-common.toml",
+                      "sha256":  "3c9ccf9ddb67bbb16a6e59ee8bee9531dca9c07dd58bf12f5dde6d482a577dc6",
+                      "size":  411,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/curios-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/curios-client.toml",
+                      "sha256":  "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc",
+                      "size":  706,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/curios-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/curios-common.toml",
+                      "sha256":  "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea",
+                      "size":  161,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/deltaboxlib.common.conf",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/deltaboxlib.common.conf",
+                      "sha256":  "89098eae0a3a835a68f250971c51ac8bfa3cfdd21c4896201e33b5a2d037229f",
+                      "size":  370,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/dummmmmmy-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/dummmmmmy-client.toml",
+                      "sha256":  "5647f914b26b4f8d7279a574baf3716dd08f9056ff77fe54c0798ee66a149927",
+                      "size":  1611,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/dummmmmmy-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/dummmmmmy-common.toml",
+                      "sha256":  "951f25df08b8ba7c1f353d225f503ee103fff7df85eb8570dd68e877b217587a",
+                      "size":  1277,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/embeddium-mixins.properties",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/embeddium-mixins.properties",
+                      "sha256":  "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619",
+                      "size":  269,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/embeddium-options.json",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/embeddium-options.json",
+                      "sha256":  "b78e1a745d5080dc2e50dd192982aeb59f32b1645626b77ac38a2b725ea52122",
+                      "size":  851,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/entityculling.json",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/entityculling.json",
+                      "sha256":  "e92e6772c4b6ec28b9c179c80831d56d11fc65064591424a120133d397b2ab49",
+                      "size":  2228,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/farmersdelight-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/farmersdelight-client.toml",
+                      "sha256":  "940f68676859e852c600974c4776e986453ce7d3b2cf27ac156535e26c160e11",
+                      "size":  478,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/farmersdelight-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/farmersdelight-common.toml",
+                      "sha256":  "459c4d9fcf137f0533da3280349f2abe51510497632130cbc23507dd121b1bd8",
+                      "size":  3930,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/ferritecore-mixin.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/ferritecore-mixin.toml",
+                      "sha256":  "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6",
+                      "size":  1516,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/flywheel-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/flywheel-client.toml",
+                      "sha256":  "91830a62c24898b197ea5a244924e8b9388bd72c50e4ba4e91efa21264168716",
+                      "size":  623,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/fml.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/fml.toml",
+                      "sha256":  "506f0c4c714bf1528d45ab8202f303bde6ba5f9e53778c92a679efbc185afb12",
+                      "size":  1148,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/forge-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/forge-client.toml",
+                      "sha256":  "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc",
+                      "size":  1628,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/framedblocks-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/framedblocks-client.toml",
+                      "sha256":  "973a9e319c877b509ba81b548700217034d7d3c75c242ec6673ce004abfcf6cb",
+                      "size":  5520,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/framedblocks-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/framedblocks-common.toml",
+                      "sha256":  "3df7937868159c8c2570d09c9ef9e0a1127dfbab70c3404c8fd069c7390d39ff",
+                      "size":  93,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/modernfix-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/modernfix-common.toml",
+                      "sha256":  "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66",
+                      "size":  107,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/modernfix-mixins.properties",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/modernfix-mixins.properties",
+                      "sha256":  "cc9db08ca3f44714cf14117fb1772eed88c9cc3272fea6d17e657292c8799fe0",
+                      "size":  6643,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/moonlight-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/moonlight-client.toml",
+                      "sha256":  "47297d47ca3fa4525d1adbc7234b9b0dc2ee490b87216fe6002e34ff69acac08",
+                      "size":  1027,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/moonlight-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/moonlight-common.toml",
+                      "sha256":  "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf",
+                      "size":  1023,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/musicbox.common.conf",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/musicbox.common.conf",
+                      "sha256":  "a8f6170704a149f686062235771258b44fe9feaeb2e944a1ce624e53da9d6d51",
+                      "size":  114,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/pointblank-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/pointblank-common.toml",
+                      "sha256":  "8e6e843ed37e8d50285d67450ea38a8fa156b3e25df80143c2ec3fcfb29cc57e",
+                      "size":  4269,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/pointblank-items.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/pointblank-items.toml",
+                      "sha256":  "9b2fe0179457d8a8a1f8b1a3edc231ebc9913961d7a49ad2e73f0b35c38f1f14",
+                      "size":  11830,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/ponder-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/ponder-client.toml",
+                      "sha256":  "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8",
+                      "size":  619,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/refurbished_furniture.client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/refurbished_furniture.client.toml",
+                      "sha256":  "f151762bc99261b0244618cb3cc856e4d1fe089b6cf9eaf7b23c42a9fbc57970",
+                      "size":  1177,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/refurbished_furniture.server.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/refurbished_furniture.server.toml",
+                      "sha256":  "b6cf6c5f279dc0c07877b1f305395231eefc31a251818adafad4cca42efa5a05",
+                      "size":  8209,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/securitycraft-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/securitycraft-client.toml",
+                      "sha256":  "b389265c37589ce6ff1581890fd2c0766b6477e223447a9670ba153008d331e1",
+                      "size":  1951,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/sodiumdynamiclights-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/sodiumdynamiclights-client.toml",
+                      "sha256":  "64d2ce1b1675f17e0807180b9680ef9c97e4b92ac86962b7cbf27f0db4926eb6",
+                      "size":  659,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/sodiumextras-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/sodiumextras-client.toml",
+                      "sha256":  "feb80f072dd672323a6fc1f96f073472d35cb6e9681c7d71f835d5efb2bad37a",
+                      "size":  4966,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/supplementaries-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/supplementaries-client.toml",
+                      "sha256":  "33057c518c3901a5bfadedb064c0bcfbd6fc6fcb7519736ac11e4c9e440ae4d8",
+                      "size":  9371,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/supplementaries-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/supplementaries-common.toml",
+                      "sha256":  "0ec0c0ef3729d1135c51135fd7275807f72e293d20edafa30646040ac17773ad",
+                      "size":  24952,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/tempad-client.jsonc",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/tempad-client.jsonc",
+                      "sha256":  "d56d8431a85eeabaa8007550f4557112b813922a9036414cb6eea11fefd753ae",
+                      "size":  299,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/tempad.jsonc",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/tempad.jsonc",
+                      "sha256":  "103249151fef996292834f3c4628d929305097d6f4f9da348870a17c167bcd6b",
+                      "size":  1930,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/tfmg-common.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/tfmg-common.toml",
+                      "sha256":  "d91be8bffe5618e564ff447925bd23f3299f9bf0a7c928028d235505a4b7314e",
+                      "size":  3735,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/transition.json",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/transition.json",
+                      "sha256":  "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c",
+                      "size":  97,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/trender.json",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/trender.json",
+                      "sha256":  "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2",
+                      "size":  44,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/voicechat-client.toml",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/voicechat-client.toml",
+                      "sha256":  "24a7b91377e08d0d8bc2805793c8150d473241aa816cbaa6fca9d254aa537ca5",
+                      "size":  94,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/WalkieTalkie.properties",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/WalkieTalkie.properties",
+                      "sha256":  "966db186653596d64a0eef2993c8b8e543b957ea6ad6d0bce7aac9253fcb566a",
+                      "size":  427,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/jei/blacklist.cfg",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/jei/blacklist.cfg",
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "size":  0,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/jei/ingredient-list-mod-sort-order.ini",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/jei/ingredient-list-mod-sort-order.ini",
+                      "sha256":  "eabf99933d99d21c5e0b604c76aaf18d4359c0f7ab9928f0c35d605bee4dd71f",
+                      "size":  554,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/jei/ingredient-list-type-sort-order.ini",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/jei/ingredient-list-type-sort-order.ini",
+                      "sha256":  "39b5426fb7faf645a83c210d457352b05f64859d4b9adb58242c113c2c8e6878",
+                      "size":  74,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/jei/jei-client.ini",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/jei/jei-client.ini",
+                      "sha256":  "8c5ae3646c07bfd87fe9259333c2df2b7eb2670cd0c64c21f48f69e0a5629a18",
+                      "size":  7991,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/jei/jei-colors.ini",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/jei/jei-colors.ini",
+                      "sha256":  "5f37aacd70460fdc2631ff45e98e8a2ce4e52d3e9a50917edf40eeed1236952e",
+                      "size":  1338,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/jei/jei-debug.ini",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/jei/jei-debug.ini",
+                      "sha256":  "ee9bb0f0f8465629951fe9a532f3ebe3327671a12d4cc6395860d7f7494b970b",
+                      "size":  918,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/jei/jei-mod-id-format.ini",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/jei/jei-mod-id-format.ini",
+                      "sha256":  "326b4f9b813ca8183bfaeee184cf7248c7a75c4d85b59322e349c0e964c253f3",
+                      "size":  463,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/jei/recipe-category-sort-order.ini",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/jei/recipe-category-sort-order.ini",
+                      "sha256":  "d7223f66d598ce975c0b1331c9385132adcdd65241da5d954ad29ebeadb377bf",
+                      "size":  1567,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/voicechat/category-volumes.properties",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/voicechat/category-volumes.properties",
+                      "sha256":  "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56",
+                      "size":  46,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/voicechat/translations.properties",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/voicechat/translations.properties",
+                      "sha256":  "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1",
+                      "size":  1182,
+                      "once":  true
+                  },
+                  {
+                      "path":  "config/voicechat/voicechat-client.properties",
+                      "url":  "https://raw.githubusercontent.com/stimoi/site139-modpack/main/config/voicechat/voicechat-client.properties",
+                      "sha256":  "dd8059e7748cea0840b67df27146409e688f698a84f5a5968c5f71adb65b0222",
+                      "size":  5062,
+                      "once":  true
+                  }
+              ]
+}
