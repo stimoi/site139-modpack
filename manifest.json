@@ -724,10 +724,10 @@
       "once": false
     },
     {
-      "path": "mods/site139_objets-1.1.0.jar",
-      "url": "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139_objets-1.1.0.jar",
-      "sha256": "784e7d1c530c7df968bf243ab44b455fa515f8f80000bcce03465f753bdb4803",
-      "size": 85552,
+      "path": "mods/site139_objets-1.1.1.jar",
+      "url": "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139_objets-1.1.1.jar",
+      "sha256": "e0223476520d235a598d9623ef10596ef8881bcbfe0c2c65e9d79e9da37a786c",
+      "size": 76566,
       "once": false
     },
     {
