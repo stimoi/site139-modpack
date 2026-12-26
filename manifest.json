@@ -451,13 +451,6 @@
       "once": false
     },
     {
-      "path": "mods/Jade-1.20.1-Forge-11.13.4.jar",
-      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/Fsg63VLw/Jade-1.20.1-Forge-11.13.4.jar",
-      "sha256": "4b9c7ca7794e728d003fb94b2e579a5bde6ec9cc3c2f965e1209876baab423d3",
-      "size": 553523,
-      "once": false
-    },
-    {
       "path": "mods/Lazr's Lib-1.20-1.1.1.jar",
       "url": "https://edge.forgecdn.net/files/5654/672/Lazr's%20Lib-1.20-1.1.1.jar",
       "sha256": "0935a08ae878f498f5423daa3f4c2facd78f1056b770fe1411bd16e2cf57ab3a",
@@ -469,13 +462,6 @@
       "url": "https://edge.forgecdn.net/files/8776/960/SCP%20Foundation%20Requisites%203.2.jar",
       "sha256": "6072fa64c55265ee5b5c47182ffcf7ee130909cee97d4082917fd7374d1603e6",
       "size": 80281116,
-      "once": false
-    },
-    {
-      "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
-      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/PM9yAW1G/Searchables-forge-1.20.1-1.0.3.jar",
-      "sha256": "461add180eb595004d3c9f5ac0ce337752e403077f96b38304800eadf01fb825",
-      "size": 77732,
       "once": false
     },
     {
@@ -532,20 +518,6 @@
       "url": "https://edge.forgecdn.net/files/4602/980/cfm-forge-1.20.1-7.0.0-pre36.jar",
       "sha256": "5fdbc245003d2cb46b92eb9120d7bca7f03422628daed24c818baa195efe8663",
       "size": 2613393,
-      "once": false
-    },
-    {
-      "path": "mods/chat_heads-0.15.7-forge-1.20.jar",
-      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/UJALMfLK/chat_heads-0.15.7-forge-1.20.jar",
-      "sha256": "1cfed5826ca81787618dde3d8e52fdf06068a76712d45327ec36046229f955e7",
-      "size": 724902,
-      "once": false
-    },
-    {
-      "path": "mods/chatanimation-forge-1.3.6+mc1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/NO088RCu/chatanimation-forge-1.3.6%2Bmc1.20.1.jar",
-      "sha256": "e2b5bd0a9eacd3e982d6bde3f6a48af8d0e129bcd53f04f90f9f9a510fd68c1f",
-      "size": 1060292,
       "once": false
     },
     {
@@ -661,13 +633,6 @@
       "once": false
     },
     {
-      "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/skYziQQL/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
-      "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b",
-      "size": 625185,
-      "once": false
-    },
-    {
       "path": "mods/kotlinforforge-4.12.0-all.jar",
       "url": "https://edge.forgecdn.net/files/7291/67/kotlinforforge-4.12.0-all.jar",
       "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
@@ -696,13 +661,6 @@
       "once": false
     },
     {
-      "path": "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
-      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/lJlW5r8R/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
-      "sha256": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8",
-      "size": 37178,
-      "once": false
-    },
-    {
       "path": "mods/modernfix-forge-5.29.1+mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/3tOhOJc4/modernfix-forge-5.29.1%2Bmc1.20.1.jar",
       "sha256": "947e22f5012cdf8c94b0793f1fdaaac5e86ad8585611a6f114699536d7bee306",
@@ -728,13 +686,6 @@
       "url": "https://edge.forgecdn.net/files/7553/148/nfm-2026.01.30-1.20.1.jar",
       "sha256": "3422c2b7aafa436127e605fc00e450fbbe36836c5b8c6b03eb43d23270318111",
       "size": 2347618,
-      "once": false
-    },
-    {
-      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
-      "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
-      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
-      "size": 2851119,
       "once": false
     },
     {
@@ -805,13 +756,6 @@
       "url": "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139_textures-1.4.0.jar",
       "sha256": "311ec9c03b1c25311e7fd3f9319c6ff153801e2b9b58e31b23427bd5aeccbaaa",
       "size": 1562732,
-      "once": false
-    },
-    {
-      "path": "mods/skinlayers3d-forge-1.12.0-mc1.20.1.jar",
-      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/dLPnlqQ2/skinlayers3d-forge-1.12.0-mc1.20.1.jar",
-      "sha256": "14649fd7be67f037227251b72cffa2b2e2c09f8a87b27e090615d7fa5f12c790",
-      "size": 2097005,
       "once": false
     },
     {
@@ -1001,6 +945,55 @@
           "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/EjdIWWqG/dynamic-fps-3.11.4%2Bminecraft-1.20.0-forge.jar",
           "sha256": "b0ecdf3a0619208441062ceeebce79256223ac4e341844a09a6859170d671920",
           "size": 402345,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "skins3d",
+      "name": "Skins en 3D",
+      "text": "La deuxième couche des skins prend du relief.",
+      "files": [
+        {
+          "path": "mods/skinlayers3d-forge-1.12.0-mc1.20.1.jar",
+          "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/dLPnlqQ2/skinlayers3d-forge-1.12.0-mc1.20.1.jar",
+          "sha256": "14649fd7be67f037227251b72cffa2b2e2c09f8a87b27e090615d7fa5f12c790",
+          "size": 2097005,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "tchat",
+      "name": "Tchat amélioré",
+      "text": "Tête du joueur devant ses messages, et messages qui glissent en douceur.",
+      "files": [
+        {
+          "path": "mods/chat_heads-0.15.7-forge-1.20.jar",
+          "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/UJALMfLK/chat_heads-0.15.7-forge-1.20.jar",
+          "sha256": "1cfed5826ca81787618dde3d8e52fdf06068a76712d45327ec36046229f955e7",
+          "size": 724902,
+          "once": false
+        },
+        {
+          "path": "mods/chatanimation-forge-1.3.6+mc1.20.1.jar",
+          "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/NO088RCu/chatanimation-forge-1.3.6%2Bmc1.20.1.jar",
+          "sha256": "e2b5bd0a9eacd3e982d6bde3f6a48af8d0e129bcd53f04f90f9f9a510fd68c1f",
+          "size": 1060292,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "viseur",
+      "name": "Infos sur ce qui est visé",
+      "text": "Nom du bloc ou de la créature visée, en haut de l’écran. Les joueurs ne sont pas nommés.",
+      "files": [
+        {
+          "path": "mods/Jade-1.20.1-Forge-11.13.4.jar",
+          "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/Fsg63VLw/Jade-1.20.1-Forge-11.13.4.jar",
+          "sha256": "4b9c7ca7794e728d003fb94b2e579a5bde6ec9cc3c2f965e1209876baab423d3",
+          "size": 553523,
           "once": false
         }
       ]
