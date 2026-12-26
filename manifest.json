@@ -423,13 +423,6 @@
       "once": false
     },
     {
-      "path": "mods/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260227.jar",
-      "url": "https://cdn.modrinth.com/data/vFAmwl6B/versions/CaWlRoYD/CustomNPCs-1.20.1-GBPort-Unofficial-1.20.1.20260227.jar",
-      "sha256": "3756bed8a2b8b2a45fd8ba8aab2be54b0ea3d2e258819426f65e00a5f83ef4d9",
-      "size": 10846030,
-      "once": false
-    },
-    {
       "path": "mods/Egorich SCP Labels 3.0.0.jar",
       "url": "https://edge.forgecdn.net/files/6859/236/Egorich%20SCP%20Labels%203.0.0.jar",
       "sha256": "9b38403d3899a8ef71284326a657b9beff1402c6445c149a33eef9aec8e2c211",
