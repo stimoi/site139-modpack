@@ -577,13 +577,6 @@
       "once": false
     },
     {
-      "path": "mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
-      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/2f5mEUPY/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
-      "sha256": "ffaac96e37e6fa950080e2eb4aa361aa8b7bd6c4370862f39893ac2d266d7c14",
-      "size": 680255,
-      "once": false
-    },
-    {
       "path": "mods/entityculling-forge-1.12.3-mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/cpYS7AdN/entityculling-forge-1.12.3-mc1.20.1.jar",
       "sha256": "6e2e5bee12bca8295cfbe944dded983ce8f328125f28714b116c51ad309f428d",
