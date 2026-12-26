@@ -853,8 +853,8 @@
   "options": [
     {
       "id": "shaders",
-      "name": "Shaders",
-      "text": "Lumières, ombres et eau réalistes. Demande une bonne carte graphique ; en jeu : Options, Options graphiques, Shader Packs.",
+      "name": "Oculus",
+      "text": "Active les shaders : lumières, ombres et eau réalistes. Deux packs fournis, Complementary et MakeUp. Demande une bonne carte graphique ; en jeu : Options, Options graphiques, Shader Packs.",
       "files": [
         {
           "path": "mods/oculus-mc1.20.1-1.8.0.jar",
@@ -880,58 +880,9 @@
       ]
     },
     {
-      "id": "zoom",
-      "name": "Zoom",
-      "text": "Zoom fluide, touche réglable dans les commandes du jeu.",
-      "files": [
-        {
-          "path": "mods/zume-1.2.2.jar",
-          "url": "https://cdn.modrinth.com/data/o6qsdrrQ/versions/Rh2ImJ86/zume-1.2.2.jar",
-          "sha256": "c33b99e8976dfeb0aeb1afcc2ad8e65c7310532ae5ccc38c75317d672dc95e6f",
-          "size": 99445,
-          "once": false
-        }
-      ]
-    },
-    {
-      "id": "meteo",
-      "name": "Météo et bulles",
-      "text": "Pluie, neige et bulles plus détaillées.",
-      "files": [
-        {
-          "path": "mods/particlerain-4.0.5+1.20.1-forge.jar",
-          "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/uYcm7WIM/particlerain-4.0.5%2B1.20.1-forge.jar",
-          "sha256": "d58b7a73e1fa764fec7aa900c9e6f0373ba505ad1867488dddfe4392e00b781c",
-          "size": 1261620,
-          "once": false
-        },
-        {
-          "path": "mods/make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar",
-          "url": "https://cdn.modrinth.com/data/gPCdW0Wr/versions/B7ndPMxE/make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar",
-          "sha256": "a702dc463ddf4d0a8b7d1fb90e9f718c66f131b9f038687f8df2e063b94d329e",
-          "size": 29475,
-          "once": false
-        }
-      ]
-    },
-    {
-      "id": "animations",
-      "name": "Animations des joueurs",
-      "text": "Gestes visibles pour manger, grimper, ramer ou tenir une carte.",
-      "files": [
-        {
-          "path": "mods/notenoughanimations-forge-1.12.8-mc1.20.1.jar",
-          "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/ZexkJKYT/notenoughanimations-forge-1.12.8-mc1.20.1.jar",
-          "sha256": "3e0f1c56608dee1743a6bcf13c4a1f17a86e236d7b125e3e84fd271da4581faf",
-          "size": 1877968,
-          "once": false
-        }
-      ]
-    },
-    {
       "id": "fluidite",
-      "name": "Fluidité",
-      "text": "Affichage plus rapide, et jeu au repos quand la fenêtre est en arrière-plan.",
+      "name": "ImmediatelyFast",
+      "text": "Accélère l'affichage des menus, des textes et des créatures : plus d'images par seconde.",
       "files": [
         {
           "path": "mods/ImmediatelyFast-Forge-1.5.6+1.20.4.jar",
@@ -939,7 +890,14 @@
           "sha256": "fdf5728ac785c12e4dd7bf1c7b5be133ff6228674fe9ca56f5b445b775f75cc1",
           "size": 532088,
           "once": false
-        },
+        }
+      ]
+    },
+    {
+      "id": "repos",
+      "name": "Dynamic FPS",
+      "text": "Met le jeu au repos quand sa fenêtre est en arrière-plan : le PC chauffe moins.",
+      "files": [
         {
           "path": "mods/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
           "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/EjdIWWqG/dynamic-fps-3.11.4%2Bminecraft-1.20.0-forge.jar",
@@ -951,8 +909,8 @@
     },
     {
       "id": "skins3d",
-      "name": "Skins en 3D",
-      "text": "La deuxième couche des skins prend du relief.",
+      "name": "3D Skin Layers",
+      "text": "Donne du relief à la deuxième couche des skins : cheveux, veste, chapeau.",
       "files": [
         {
           "path": "mods/skinlayers3d-forge-1.12.0-mc1.20.1.jar",
@@ -964,9 +922,23 @@
       ]
     },
     {
+      "id": "animations",
+      "name": "Not Enough Animations",
+      "text": "Ajoute les gestes visibles à la troisième personne : manger, grimper, ramer, tenir une carte.",
+      "files": [
+        {
+          "path": "mods/notenoughanimations-forge-1.12.8-mc1.20.1.jar",
+          "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/ZexkJKYT/notenoughanimations-forge-1.12.8-mc1.20.1.jar",
+          "sha256": "3e0f1c56608dee1743a6bcf13c4a1f17a86e236d7b125e3e84fd271da4581faf",
+          "size": 1877968,
+          "once": false
+        }
+      ]
+    },
+    {
       "id": "tchat",
-      "name": "Tchat amélioré",
-      "text": "Tête du joueur devant ses messages, et messages qui glissent en douceur.",
+      "name": "Chat Heads",
+      "text": "Affiche la tête du joueur devant ses messages dans le tchat.",
       "files": [
         {
           "path": "mods/chat_heads-0.15.7-forge-1.20.jar",
@@ -974,7 +946,14 @@
           "sha256": "1cfed5826ca81787618dde3d8e52fdf06068a76712d45327ec36046229f955e7",
           "size": 724902,
           "once": false
-        },
+        }
+      ]
+    },
+    {
+      "id": "tchat_anime",
+      "name": "Chat Animation",
+      "text": "Fait apparaître les messages du tchat en douceur, avec un petit glissement.",
+      "files": [
         {
           "path": "mods/chatanimation-forge-1.3.6+mc1.20.1.jar",
           "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/NO088RCu/chatanimation-forge-1.3.6%2Bmc1.20.1.jar",
@@ -986,8 +965,8 @@
     },
     {
       "id": "viseur",
-      "name": "Infos sur ce qui est visé",
-      "text": "Nom du bloc ou de la créature visée, en haut de l’écran. Les joueurs ne sont pas nommés.",
+      "name": "Jade",
+      "text": "Affiche en haut de l'écran le nom du bloc ou de la créature visée. Les joueurs ne sont pas nommés.",
       "files": [
         {
           "path": "mods/Jade-1.20.1-Forge-11.13.4.jar",
@@ -1000,14 +979,56 @@
     },
     {
       "id": "nourriture",
-      "name": "Infos nourriture",
-      "text": "Montre ce que chaque aliment rapporte.",
+      "name": "AppleSkin",
+      "text": "Montre combien de faim et de saturation rapporte chaque aliment.",
       "files": [
         {
           "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
           "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar",
           "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
           "size": 47428,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "name": "Zume",
+      "text": "Ajoute un zoom fluide, touche réglable dans les commandes du jeu.",
+      "files": [
+        {
+          "path": "mods/zume-1.2.2.jar",
+          "url": "https://cdn.modrinth.com/data/o6qsdrrQ/versions/Rh2ImJ86/zume-1.2.2.jar",
+          "sha256": "c33b99e8976dfeb0aeb1afcc2ad8e65c7310532ae5ccc38c75317d672dc95e6f",
+          "size": 99445,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "meteo",
+      "name": "Particle Rain",
+      "text": "Remplace la pluie et la neige par des gouttes et des flocons plus détaillés.",
+      "files": [
+        {
+          "path": "mods/particlerain-4.0.5+1.20.1-forge.jar",
+          "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/uYcm7WIM/particlerain-4.0.5%2B1.20.1-forge.jar",
+          "sha256": "d58b7a73e1fa764fec7aa900c9e6f0373ba505ad1867488dddfe4392e00b781c",
+          "size": 1261620,
+          "once": false
+        }
+      ]
+    },
+    {
+      "id": "bulles",
+      "name": "Make Bubbles Pop",
+      "text": "Fait monter les bulles jusqu'à la surface, où elles éclatent.",
+      "files": [
+        {
+          "path": "mods/make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar",
+          "url": "https://cdn.modrinth.com/data/gPCdW0Wr/versions/B7ndPMxE/make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar",
+          "sha256": "a702dc463ddf4d0a8b7d1fb90e9f718c66f131b9f038687f8df2e063b94d329e",
+          "size": 29475,
           "once": false
         }
       ]
