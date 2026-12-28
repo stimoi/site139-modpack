@@ -834,6 +834,13 @@
       "sha256": "4fdba55afc3b06eb7f646527437d1233a8f556ce3ad5712d8781f37525c7189b",
       "size": 169451,
       "once": false
+    },
+    {
+      "path": "mods/worldedit-mod-7.2.15.jar",
+      "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/Wrlqaul6/worldedit-mod-7.2.15.jar",
+      "sha256": "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c",
+      "size": 5825402,
+      "once": false
     }
   ],
   "options": [
