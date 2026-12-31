@@ -738,10 +738,10 @@
       "once": false
     },
     {
-      "path": "mods/site139_textures-1.4.0.jar",
-      "url": "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139_textures-1.4.0.jar",
-      "sha256": "311ec9c03b1c25311e7fd3f9319c6ff153801e2b9b58e31b23427bd5aeccbaaa",
-      "size": 1562732,
+      "path": "mods/site139_textures-1.4.1.jar",
+      "url": "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139_textures-1.4.1.jar",
+      "sha256": "f76919c6a97bd51f3c4719b70e1283c6adece27f8bacd955f6265d5e364429e5",
+      "size": 1563114,
       "once": false
     },
     {
