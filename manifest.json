@@ -710,6 +710,13 @@
       "once": false
     },
     {
+      "path": "mods/sarosregionprotector-1.1.jar",
+      "url": "https://cdn.modrinth.com/data/7PMNmmRr/versions/IhyYUOg5/sarosregionprotector-1.1.jar",
+      "sha256": "daae02963cc03f8477d76e4466fd351f54da14811bb5c16bdcbb6f40173fd67e",
+      "size": 228160,
+      "once": false
+    },
+    {
       "path": "mods/site139-0.9.2.jar",
       "url": "https://raw.githubusercontent.com/stimoi/site139-modpack/main/mods/site139-0.9.2.jar",
       "sha256": "8192e1e2df10e455b8c37a33cbbe1620c0eae94643d97286f467fcd0b0c4e35d",
