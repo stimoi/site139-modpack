@@ -841,6 +841,13 @@
       "sha256": "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c",
       "size": 5825402,
       "once": false
+    },
+    {
+      "path": "mods/yawp-1.20.1-forge-0.6.3-beta1.jar",
+      "url": "https://cdn.modrinth.com/data/py6EMmAJ/versions/M5176xme/yawp-1.20.1-forge-0.6.3-beta1.jar",
+      "sha256": "58574a264e9620f83b1e24d6b131107ee2dacf279796df5d7bb24b188004227c",
+      "size": 719255,
+      "once": false
     }
   ],
   "options": [
